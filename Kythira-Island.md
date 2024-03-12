@@ -1,3 +1,5 @@
+![Kythira island](https://www.kithera.gr/images/home21/paralia-kaladi.jpg)
+
 # Get to know Kythera: The island of heavenly Venus
 
 We welcome you to Kythira, a magical island in the southeast Aegean, drowned in greenery and rich in history and mythology. Known as the island of Venus, Kythera enchants visitors with its beauty, serenity and authenticity.
